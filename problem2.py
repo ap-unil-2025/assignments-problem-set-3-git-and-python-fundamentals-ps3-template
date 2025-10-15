@@ -7,7 +7,7 @@ def celsius_to_fahrenheit(celsius):
     """
     Convert Celsius to Fahrenheit.
     Formula: F = (C × 9/5) + 32
-
+print("Hello from Problem 2!")
     Args:
         celsius (float): Temperature in Celsius
 
